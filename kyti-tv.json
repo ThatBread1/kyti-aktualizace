@@ -1,9 +1,9 @@
 {
-  "versionCode": 211,
-  "versionName": "211",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-tv/kyti-tv-211.apk",
-  "sha256": "e0944f5a95b7fba525e4e698afbb563a97a2ab69fbda82b4ea5098b5006e91a1",
+  "versionCode": 212,
+  "versionName": "212",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-tv/kyti-tv-212.apk",
+  "sha256": "22682fe4f9b935cd26b517b3d707c9721d0aa0a95a73079632c06705079a541a",
   "size": 23440906,
-  "notes": "Zkušební verze: tichá aktualizace a znovuotevření",
-  "published": "2026-12-10T10:48:04Z"
+  "notes": "Tlačítko Aktualizovat drží označení, Nastavení se samo podívá po nové verzi",
+  "published": "2026-12-10T10:52:28Z"
 }

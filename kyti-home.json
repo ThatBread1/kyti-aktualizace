@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "v65",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-65.apk",
-  "sha256": "bb6f4685a05c0e4bc5d8305c2ac0037615f01e2e95baa97f4d213b54095e1933",
-  "size": 824265,
-  "notes": "Po aktualizaci Kyti TV se aplikace sama znovu otevře",
-  "published": "2026-12-10T10:45:26Z"
+  "versionCode": 66,
+  "versionName": "v66",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-66.apk",
+  "sha256": "104a1ca053915231162f641d8b19bec85174600bee2cc156f8563b72d5f6f09a",
+  "size": 824469,
+  "notes": "Text pod Aktualizací je celý vidět",
+  "published": "2026-12-10T10:52:33Z"
 }

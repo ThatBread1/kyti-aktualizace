@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "v66",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-66.apk",
-  "sha256": "104a1ca053915231162f641d8b19bec85174600bee2cc156f8563b72d5f6f09a",
-  "size": 824469,
-  "notes": "Text pod Aktualizací je celý vidět",
-  "published": "2026-12-10T10:52:33Z"
+  "versionCode": 68,
+  "versionName": "v68",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-68.apk",
+  "sha256": "1dbd156c5cb49b2236897cb0af7a7cf03bc1afb70a052615aa5df9b3f862f1f8",
+  "size": 824501,
+  "notes": "Aktualizace bez potvrzování",
+  "published": "2026-12-10T10:59:03Z"
 }

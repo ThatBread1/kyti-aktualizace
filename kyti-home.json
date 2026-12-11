@@ -1,9 +1,9 @@
 {
-  "versionCode": 71,
-  "versionName": "v71",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-71.apk",
-  "sha256": "8b546b488087ee8c975cc9ff90cda9cf22d25c3dc930c94d4b30ae88ca6a3610",
-  "size": 825189,
-  "notes": "Tlačítko AUDIO na ovladači Xiaomi otevře výběr zvukového výstupu",
-  "published": "2026-12-11T15:16:51Z"
+  "versionCode": 72,
+  "versionName": "v72",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-72.apk",
+  "sha256": "00dcd07e9fef969e5eea9b3ca03677129ada1abb189e817fa506bae3d62274eb",
+  "size": 825225,
+  "notes": "Tlačítko AUDIO podruhé zavře Zvukový výstup",
+  "published": "2026-12-11T15:23:45Z"
 }

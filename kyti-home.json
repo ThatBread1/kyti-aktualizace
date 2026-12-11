@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
-  "versionName": "v73",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-73.apk",
-  "sha256": "2766880a029a04e7b3299d90b718609c1db5b489347b8d2a46c4d3f13772330f",
-  "size": 825237,
-  "notes": "Zvuk pohybu i při sjetí z horní lišty na aplikace; AUDIO podruhé zavře Zvukový výstup",
-  "published": "2026-12-11T15:25:19Z"
+  "versionCode": 74,
+  "versionName": "v74",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-74.apk",
+  "sha256": "0ad362ab4af39770761926140c9b9d24b3e7bc40a461f74ac1242dbfc7443045",
+  "size": 825329,
+  "notes": "Televize Xiaomi: hlasitost jako od Xiaomi (plynulé držení), tlačítko nastavení otevře rychlé menu",
+  "published": "2026-12-11T15:34:31Z"
 }

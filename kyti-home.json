@@ -1,9 +1,9 @@
 {
-  "versionCode": 72,
-  "versionName": "v72",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-72.apk",
-  "sha256": "00dcd07e9fef969e5eea9b3ca03677129ada1abb189e817fa506bae3d62274eb",
-  "size": 825225,
-  "notes": "Tlačítko AUDIO podruhé zavře Zvukový výstup",
-  "published": "2026-12-11T15:23:45Z"
+  "versionCode": 73,
+  "versionName": "v73",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-73.apk",
+  "sha256": "2766880a029a04e7b3299d90b718609c1db5b489347b8d2a46c4d3f13772330f",
+  "size": 825237,
+  "notes": "Zvuk pohybu i při sjetí z horní lišty na aplikace; AUDIO podruhé zavře Zvukový výstup",
+  "published": "2026-12-11T15:25:19Z"
 }

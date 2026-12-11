@@ -1,9 +1,9 @@
 {
-  "versionCode": 70,
-  "versionName": "v70",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-70.apk",
-  "sha256": "7cd6ec6ea51470c11e0e1d0de6b50e9a266dc3c095ddb5e16132062962af09c6",
-  "size": 825081,
-  "notes": "Nastavení se samo podívá po nové verzi",
-  "published": "2026-12-10T11:10:14Z"
+  "versionCode": 71,
+  "versionName": "v71",
+  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-home/kyti-home-71.apk",
+  "sha256": "8b546b488087ee8c975cc9ff90cda9cf22d25c3dc930c94d4b30ae88ca6a3610",
+  "size": 825189,
+  "notes": "Tlačítko AUDIO na ovladači Xiaomi otevře výběr zvukového výstupu",
+  "published": "2026-12-11T15:16:51Z"
 }

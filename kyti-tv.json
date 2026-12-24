@@ -1,9 +1,9 @@
 {
-  "versionCode": 216,
-  "versionName": "216",
-  "url": "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-tv/kyti-tv-216.apk",
-  "sha256": "a5a53690e9b9f13e4c00d4f1c01fbb80072e4b3fff0697259b8241bd348fba0b",
-  "size": 23440906,
-  "notes": "Profil vybraný na domovské obrazovce se v Kyti TV přihlásí vždy",
-  "published": "2026-12-11T15:38:08Z"
+    "versionCode":  217,
+    "versionName":  "217",
+    "url":  "https://raw.githubusercontent.com/ThatBread1/kyti-aktualizace/main/kyti-tv/kyti-tv-217.apk",
+    "sha256":  "088fcfef42a9f4c3052aaea3c4b63364a1facdc25bbc10551dbd3b31ccd3621f",
+    "size":  22797834,
+    "notes":  "Vybírá zdroje podle skutečného jazyka zvuku a hledá i se slovem dabing",
+    "published":  "2026-12-24T16:48:40Z"
 }
